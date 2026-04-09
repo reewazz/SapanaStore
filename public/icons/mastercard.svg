@@ -1,0 +1,13 @@
+<svg width="800px" height="700px" viewBox="0 0 33.6 24" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="33.6" height="24" fill="#000008"/>
+
+  <!-- Mastercard logo centered -->
+  <g transform="translate(16.8,12)">
+    <!-- Left circle (red) -->
+    <circle cx="-4.5" cy="0" r="6.5" fill="#EB001B" fill-opacity="0.8"/>
+    
+    <!-- Right circle (orange) -->
+    <circle cx="4.5" cy="0" r="6.5" fill="#FF5F00" fill-opacity="0.8"/>
+  </g>
+</svg>
